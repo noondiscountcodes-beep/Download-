@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">VIDORA</string>
+    <string name="app_subtitle">محرك اكتشاف الوسائط واختيار الجودة</string>
+
+    <string name="nav_browser">المتصفح</string>
+    <string name="nav_qa_lab">مختبر الجودة</string>
+    <string name="nav_downloads_adapters">التنزيلات والمحولات</string>
+
+    <string name="browser_url_hint">أدخل رابط صفحة ويب أو اختر من مختبر الجودة…</string>
+    <string name="browser_go_cd">الانتقال إلى الرابط</string>
+    <string name="browser_back_cd">الرجوع للصفحة السابقة</string>
+    <string name="browser_forward_cd">التقدم للصفحة التالية</string>
+    <string name="browser_refresh_cd">تحديث الصفحة</string>
+    <string name="browser_scan_cd">إعادة فحص الوسائط في الصفحة</string>
+    <string name="browser_home_title">ابدأ التصفح أو اختبر محرك الاكتشاف</string>
+    <string name="browser_home_desc">افتح أي صفحة تحتوي فيديو HTML5 أو شغّل سيناريوهات مختبر الجودة السبعة للتحقق الفوري من الاكتشاف والجودات.</string>
+    <string name="browser_open_qa_lab">فتح مختبر الجودة (7 اختبارات)</string>
+    <string name="browser_quick_demo_mp4">تجربة فيديو MP4 مباشر</string>
+
+    <string name="banner_video_detected">تم اكتشاف فيديو جديد</string>
+    <string name="banner_source_changed">تم تحديث مصدر الفيديو أثناء التشغيل</string>
+    <string name="banner_view_qualities">عرض الجودات</string>
+
+    <string name="smart_btn_video_detected">تم اكتشاف فيديو • Video Detected</string>
+    <string name="smart_btn_download_available">التنزيل متاح • Download Available</string>
+    <string name="smart_btn_downloading">جارٍ التنزيل • Downloading</string>
+    <string name="smart_btn_completed">اكتمل التنزيل • Completed</string>
+    <string name="smart_btn_unsupported">وسيط غير مدعوم • Unsupported Media</string>
+    <string name="smart_btn_protected">محتوى محمي • Protected Media</string>
+
+    <string name="sheet_media_title">بيانات الفيديو واختيار الجودة</string>
+    <string name="sheet_detected_list_title">الوسائط المكتشفة في الصفحة</string>
+    <string name="sheet_duration_label">المدة</string>
+    <string name="sheet_adapter_label">المحول</string>
+    <string name="sheet_qualities_title">الجودات المتاحة فعليًا من المصدر</string>
+    <string name="sheet_highest_badge">أعلى جودة متاحة</string>
+    <string name="sheet_audio_included">صوت مدمج</string>
+    <string name="sheet_video_only">فيديو بدون صوت</string>
+    <string name="sheet_size_unknown">الحجم غير محدد من المصدر</string>
+    <string name="sheet_download_action">بدء التنزيل</string>
+    <string name="sheet_keep_playing_note">يمكنك الاستمرار في تشغيل الفيديو بالطريقة الرسمية داخل المتصفح.</string>
+
+    <string name="confirm_dialog_title">تأكيد بدء التنزيل</string>
+    <string name="confirm_dialog_message">هل توافق على إرسال مهمة التنزيل إلى مدير التنزيلات في النظام؟ لن يبدأ أي تنزيل دون تأكيدك.</string>
+    <string name="confirm_dialog_confirm">تأكيد التنزيل</string>
+    <string name="confirm_dialog_cancel">إلغاء</string>
+
+    <string name="qa_title">مختبر الجودة والاختبارات</string>
+    <string name="qa_subtitle">تشغيل وتوثيق الاختبارات السبعة على صفحات ويب حقيقية دون اعتماد أي مصدر إلا بعد النجاح الفعلي.</string>
+    <string name="qa_run_all">تشغيل الاختبار في المتصفح</string>
+    <string name="qa_verify_auto">تشغيل التحقق التوثيقي الشامل</string>
+    <string name="qa_status_pending">بانتظار الاختبار</string>
+    <string name="qa_status_passed">ناجح وموثق</string>
+    <string name="qa_status_failed">فشل التحقق</string>
+
+    <string name="downloads_section_title">تنزيلات الجلسة الحالية</string>
+    <string name="downloads_session_badge">جلسة مؤقتة</string>
+    <string name="downloads_empty">لا توجد تنزيلات في هذه الجلسة بعد. اختر فيديو متاحًا واضغط تنزيل لمتابعته هنا.</string>
+    <string name="adapters_section_title">سجل محولات المصادر (Source Adapters)</string>
+    <string name="adapters_add_button">إضافة مصدر جديد بدون إعادة بناء</string>
+    <string name="adapters_dialog_title">تسجيل محول مصدر ديناميكي (JSON)</string>
+    <string name="adapters_dialog_save">تسجيل وتفعيل فورًا</string>
+</resources>
